@@ -26,7 +26,7 @@
 <h2 id="objective">🎯 Objective</h2>
 
 <p>
-  MISSION: PYTHON is a NASA-inspired countdown lock screen
+  This project is a NASA-inspired countdown lock screen
   built with Gemini, tracking three Python project milestones
   against a silvery moon and deep space backdrop.
   Refined through iterative prompt engineering for clean
@@ -43,7 +43,7 @@
 </p>
 
 <p>
-  <strong>Models:</strong> Gemini 4 Argon (2026)
+  <strong>Models:</strong> Gemini 4 Argon (2026), Claude Sonnet 5 (2026)
 </p>
 
 <p>
